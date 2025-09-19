@@ -1,0 +1,114 @@
+:root{
+  --accent:#f6a5c0;
+  --card-bg: rgba(255,255,255,0.85);
+  --text:#333;
+  --soft:#777;
+  font-family: "Inter", sans-serif;
+}
+html,body,#root{
+  height:100%;
+  margin:0;
+}
+.snap-vertical{
+  height:100vh;
+  scroll-snap-type:y mandatory;
+  overflow-y:auto;
+  scroll-behavior:smooth;
+}
+.page{
+  height:100vh;
+  scroll-snap-align:start;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:2rem;
+  box-sizing:border-box;
+  text-align:center;
+}
+/* 1. Sayfa */
+.page-hero{
+  background:linear-gradient(180deg,#fffafc 0%,#fdeef5 100%);
+}
+.couple{
+  font-family:"Playfair Display",serif;
+  font-size:4.2rem;
+  margin:0;
+  color:#333;
+}
+.amp{
+  margin:0 12px;
+  color:var(--accent);
+}
+.lead{
+  margin-top:1rem;
+  color:var(--soft);
+  font-size:1.1rem;
+  max-width:720px;
+  margin-left:auto;
+  margin-right:auto;
+}
+.scroll-hint{
+  margin-top:2rem;
+  color:#aaa;
+}
+/* 2. Sayfa */
+.page-info{
+  background:linear-gradient(180deg,#fffafc 0%,#fdeef5 100%);
+}
+.info-card{
+  background:var(--card-bg);
+  padding:2rem;
+  border-radius:18px;
+  max-width:760px;
+}
+/* 3. Sayfa */
+.page-form{
+  position:relative;
+  color:#fff;
+  background-image:url('/ISTEME.jpg');
+  background-size:cover;
+  background-position:center;
+  overflow:hidden;
+}
+.page-form::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.25);
+  backdrop-filter:blur(3px);
+}
+.form-wrap{
+  position:relative;
+  z-index:2;
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height:100%;
+  padding:2rem;
+  box-sizing:border-box;
+}
+.form-card{
+  max-width:520px;
+  background:rgba(255,255,255,0.15);
+  border-radius:18px;
+  padding:2rem;
+  text-align:center;
+}
+input,button{
+  display:block;
+  width:100%;
+  margin:0.6rem 0;
+  padding:0.8rem;
+  border:none;
+  border-radius:10px;
+  font-size:1rem;
+}
+button{
+  background:var(--accent);
+  color:#fff;
+  cursor:pointer;
+}
+button:hover{
+  opacity:0.9;
+}
